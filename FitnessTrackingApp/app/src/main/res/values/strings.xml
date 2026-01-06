@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">FitWear</string>
+    
+    <!-- Onboarding -->
+    <string name="welcome_title">Welcome to FitWear</string>
+    <string name="welcome_subtitle">Your personalized sportswear recommendation assistant</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Age Input -->
+    <string name="enter_age">Enter Your Age</string>
+    <string name="age_hint">Age</string>
+    <string name="continue_btn">Continue</string>
+    <string name="age_error">Please enter a valid age (13-100)</string>
+    
+    <!-- Activity Selection -->
+    <string name="select_activities">Select Your Activities</string>
+    <string name="select_activities_subtitle">Choose activities you regularly participate in</string>
+    <string name="gym">Gym / Fitness</string>
+    <string name="swimming">Swimming</string>
+    <string name="hiking">Hiking</string>
+    <string name="running">Running</string>
+    <string name="beach">Beach Activities</string>
+    <string name="activity_error">Please select at least one activity</string>
+    
+    <!-- Permissions -->
+    <string name="location_permission_title">Enable Location Services</string>
+    <string name="location_permission_message">To provide personalized recommendations based on your activity patterns, we need access to your location. This helps us identify when you visit gyms, beaches, or other fitness locations.</string>
+    <string name="location_permission_consent">I consent to location tracking for activity-based recommendations</string>
+    <string name="enable_location">Enable Location</string>
+    <string name="skip_location">Skip for Now</string>
+    <string name="location_permission_denied">Location permission is required for activity-based recommendations. You can enable it later in settings.</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Recommendations</string>
+    <string name="hello_user">Hello!</string>
+    <string name="based_on_activity">Based on your activities</string>
+    <string name="based_on_location">Based on your location patterns</string>
+    <string name="view_all">View All</string>
+    <string name="no_recommendations">No recommendations available yet. Complete your profile to get started!</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="age_label">Age</string>
+    <string name="activities_label">Activities</string>
+    <string name="location_tracking_label">Location Tracking</string>
+    <string name="location_tracking_enabled">Enabled</string>
+    <string name="location_tracking_disabled">Disabled</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="location_stats">Location Statistics</string>
+    <string name="gym_visits">Gym Visits</string>
+    <string name="beach_visits">Beach Visits</string>
+    <string name="pool_visits">Pool Visits</string>
+    
+    <!-- Recommendations -->
+    <string name="recommendation_title">Recommendations</string>
+    <string name="perfect_for">Perfect for</string>
+    <string name="view_details">View Details</string>
+    <string name="recommended_for">Recommended for: %1$s</string>
+    
+    <!-- Recommendation Details -->
+    <string name="product_details">Product Details</string>
+    <string name="why_recommended">Why Recommended</string>
+    <string name="activity_match">Matches your %1$s activity</string>
+    <string name="location_match">Based on your frequent visits to %1$s</string>
+    <string name="age_appropriate">Age-appropriate design</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="back">Back</string>
+</resources>
